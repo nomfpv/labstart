@@ -1,10 +1,22 @@
-# labstart
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/hero-still.webp">
+  <img src="docs/hero.webp" alt="labstart, a new tab that knows your homelab" width="100%">
+</picture>
+
+<div align="center">
+<br>
+
+<a href="../../releases"><img alt="download latest release" src="https://img.shields.io/badge/download-latest_release-e0434d?style=for-the-badge&labelColor=121214"></a>
+<a href="#install"><img alt="chromium extension" src="https://img.shields.io/badge/chromium-extension-e0434d?style=for-the-badge&labelColor=121214"></a>
+<a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-e0434d?style=for-the-badge&labelColor=121214"></a>
+
+</div>
 
 Based on [re-start by refact0r](https://github.com/refact0r/re-start). labstart adds homelab and network status to its terminal-style new tab, plus a toolbar badge with a status popup, a small connection chip on web pages and quiet outage alerts.
 
 ![new tab in demo mode](docs/new-tab.png)
 
-![site chip expanded](docs/site-chip.png)
+<p align="center"><img src="docs/site-chip.png" alt="site chip expanded" width="420"></p>
 
 ## Install
 
